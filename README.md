@@ -1,0 +1,9 @@
+Advanced State Management
+
+Beyond Basic Apps & "Lifting Up State"
+
+* The Problem Of Shared State: Prop Drilling
+* Embracing Component Composition
+* Sharing State with Context
+* Managing Complex State with Reducers
+* 
